@@ -37,7 +37,7 @@
 #### **Reading Notes - What Is Network Segmentation and Why It Matters?**
 
 - **In your own words, describe network segmentation**
-    - Network segementation is essentially creating separate broadcast domains to organize network
+    - Network segementation is essentially breaking up network to create separate broadcast domains and decrease the chance of collisions.
 
 - **Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?**
     - Segmentation is still important in terms of organizing and maintaining a network.
