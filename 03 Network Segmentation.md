@@ -14,7 +14,7 @@
 
 #### **Why topic matters**
 
-- Understanding & performing network segmentation is an important for network administrators.
+- Understanding & performing network segmentation is important for network administrators.
 
 #### **Reading Notes - CIDR Block Notation Explained in 2 Minutes**
 
