@@ -16,12 +16,23 @@
 
 #### **Why topic matters**
 
-- 
+- Many IT and Cybersecurity professions focus heavily on the production, maintenance, and security of Web Servers.
 
 #### **Reading Notes - What is NGINX?**
 
-- ??????
+- **What are some common use cases for NGINX?**
+    - Web serving, reverse proxying, caching, load balancing, and media streaming
+    - NGINX web servers support dyamic content, fastest web servers available
+
+- **How does NGINX handle tasks that could slow down the web server?**
+    - Acts as an intermediary, reponsible for tasks that slow down a web server, controls traffic flow (load balancer) to ensure effiency.
+
+- **Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.**
+    - "N-GIN-EX"
+    - NGINX is the fastest web server available, an organization can use it for web serving which is providing web content.
+    - An organization can also use it as a reverse proxy, which is a mechanism used to control and distribute incoming traffic more efficiently.
+    - BLUF, it will significantly improve the overall performance of your network and offers significant additional capabilities.
 
 #### **Things I want to know more about**
 
-- 
+- What are the most significant differences between NGINX and Apache web servers?
