@@ -25,7 +25,7 @@
     - NGINX web servers support dyamic content, fastest web servers available
 
 - **How does NGINX handle tasks that could slow down the web server?**
-    - Acts as an intermediary, reponsible for tasks that slow down a web server, controls traffic flow (load balancer) to ensure effiency.
+    - Acts as an intermediary, responsible for tasks that slow down a web server, controls traffic flow (load balancer) to ensure effiency.
 
 - **Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.**
     - "N-GIN-EX"
