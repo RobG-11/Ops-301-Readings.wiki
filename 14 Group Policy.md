@@ -24,7 +24,7 @@
 
 - **Name and describe different ways GPOs can benefit security**
     - **Password Policy** - Used to create various password policies users are required to follow
-    - **Systems Management** - Used to make universal modifications to users or groups of users significantly increasing IT admin efficiency
+    - **Systems Management** - Used to make universal modifications to users or groups of users, significantly increasing IT admin efficiency
     - **Health Checking** - Used to maintain the health of the network as a whole through patching & updates
 
 - **How can the acronym “LSDOU” help you figure out which policies are in effect?**
